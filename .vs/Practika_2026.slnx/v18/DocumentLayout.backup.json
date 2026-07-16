@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VisualStudio_Progects\\Practika_2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{122A17DF-E444-1B11-DDD1-66B2C346780E}|Practika_2026\\Practika_2026.csproj|d:\\visualstudio_progects\\practika_2026\\practika_2026\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122A17DF-E444-1B11-DDD1-66B2C346780E}|Practika_2026\\Practika_2026.csproj|solutionrelative:practika_2026\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122A17DF-E444-1B11-DDD1-66B2C346780E}|Practika_2026\\Practika_2026.csproj|d:\\visualstudio_progects\\practika_2026\\practika_2026\\services\\birthdayslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122A17DF-E444-1B11-DDD1-66B2C346780E}|Practika_2026\\Practika_2026.csproj|solutionrelative:practika_2026\\services\\birthdayslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122A17DF-E444-1B11-DDD1-66B2C346780E}|Practika_2026\\Practika_2026.csproj|d:\\visualstudio_progects\\practika_2026\\practika_2026\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122A17DF-E444-1B11-DDD1-66B2C346780E}|Practika_2026\\Practika_2026.csproj|solutionrelative:practika_2026\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122A17DF-E444-1B11-DDD1-66B2C346780E}|Practika_2026\\Practika_2026.csproj|d:\\visualstudio_progects\\practika_2026\\practika_2026\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122A17DF-E444-1B11-DDD1-66B2C346780E}|Practika_2026\\Practika_2026.csproj|solutionrelative:practika_2026\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122A17DF-E444-1B11-DDD1-66B2C346780E}|Practika_2026\\Practika_2026.csproj|d:\\visualstudio_progects\\practika_2026\\practika_2026\\data\\consdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122A17DF-E444-1B11-DDD1-66B2C346780E}|Practika_2026\\Practika_2026.csproj|solutionrelative:practika_2026\\data\\consdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConsDbContext.cs",
+              "DocumentMoniker": "D:\\VisualStudio_Progects\\Practika_2026\\Practika_2026\\Data\\ConsDbContext.cs",
+              "RelativeDocumentMoniker": "Practika_2026\\Data\\ConsDbContext.cs",
+              "ToolTip": "D:\\VisualStudio_Progects\\Practika_2026\\Practika_2026\\Data\\ConsDbContext.cs",
+              "RelativeToolTip": "Practika_2026\\Data\\ConsDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T11:16:36.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BirthdaysLogic.cs",
+              "DocumentMoniker": "D:\\VisualStudio_Progects\\Practika_2026\\Practika_2026\\Services\\BirthdaysLogic.cs",
+              "RelativeDocumentMoniker": "Practika_2026\\Services\\BirthdaysLogic.cs",
+              "ToolTip": "D:\\VisualStudio_Progects\\Practika_2026\\Practika_2026\\Services\\BirthdaysLogic.cs",
+              "RelativeToolTip": "Practika_2026\\Services\\BirthdaysLogic.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAwDQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T11:16:33.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\VisualStudio_Progects\\Practika_2026\\Practika_2026\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Practika_2026\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\VisualStudio_Progects\\Practika_2026\\Practika_2026\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Practika_2026\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T11:16:25.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VisualStudio_Progects\\Practika_2026\\Practika_2026\\Program.cs",
+              "RelativeDocumentMoniker": "Practika_2026\\Program.cs",
+              "ToolTip": "D:\\VisualStudio_Progects\\Practika_2026\\Practika_2026\\Program.cs",
+              "RelativeToolTip": "Practika_2026\\Program.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAIwLsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T10:34:19.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\VisualStudio_Progects\\Practika_2026\\Practika_2026\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "Practika_2026\\Models\\Person.cs",
+              "ToolTip": "D:\\VisualStudio_Progects\\Practika_2026\\Practika_2026\\Models\\Person.cs",
+              "RelativeToolTip": "Practika_2026\\Models\\Person.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwDEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T11:07:24.852Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
